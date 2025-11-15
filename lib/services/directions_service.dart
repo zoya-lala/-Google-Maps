@@ -4,7 +4,7 @@ import 'package:google_maps_flutter/google_maps_flutter.dart';
 import 'package:http/http.dart' as http;
 
 class DirectionsService {
-  final String apiKey = "AIzaSyCxfTLxrB2SxqrkxdCeWwErvOcXHrGSsF0";
+  final String apiKey = "abc";
 
   Future<Map<String, dynamic>?> getRoute(LatLng start, LatLng end) async {
     final url = Uri.parse(
